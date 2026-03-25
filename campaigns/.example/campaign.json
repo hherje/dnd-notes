@@ -1,0 +1,17 @@
+{
+  "id": "your-campaign-name",
+  "name": "Your Campaign Name",
+  "system": "D&D 5e",
+  "created": "YYYY-MM-DD",
+  "description": "A short description of your campaign.",
+  "entity_types": [
+    "characters",
+    "locations",
+    "quests",
+    "items",
+    "factions",
+    "sessions",
+    "events",
+    "lore"
+  ]
+}
